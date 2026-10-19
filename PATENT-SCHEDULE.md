@@ -1,4 +1,4 @@
-# Patent Schedule (GGL Part P)
+# Patent Schedule (Proof Protocol License 1.0 Part P)
 
 Covered Work: PP-SPEC-054: Proof of Efficacy Mapping to ISO/IEC 27001:2022, version 0.1.0
 Schedule version: 1, published 2026-10-12
