@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-054: Proof of Efficacy Mapping to ISO/IEC 27001:2022
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
