@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | ISO/IEC 27001:2022 (Edition 3) including ISO/IEC 27001:2022/Amd 1:2024; Annex A controls as aligned with ISO/IEC 27002:2022 (Edition 3) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -96,7 +96,7 @@ External frameworks can identify **what to test or examine**. Proof Protocol ind
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use ISO/IEC 27001:2022, another recognized framework, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -118,7 +118,7 @@ ISO's guidance on its name and logo (https://www.iso.org/iso-name-and-logo.html)
 
 This specification cites standard numbers, edition years, the amendment reference, clause and control references, and short titles for identification only. It reproduces no requirement, control, or guidance text, and contains no ISO/IEC content. Catalogue metadata obtained from ISO Open Data is licensed by ISO under the ODC Attribution License (ODC-By) v1.0 and, if used, MUST carry ISO's attribution.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted or access-controlled, contributors MUST NOT copy protected normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used where legally appropriate.
 
@@ -132,7 +132,7 @@ ISO's public pages do not prescribe an acknowledgment line for citing standard n
 
 If ISO Open Data catalogue metadata is incorporated, ISO's suggested attribution applies verbatim: "This work is based on the iso_deliverables_metadata dataset from ISO Open Data" "licensed under ODC Attribution License (ODC-By) v1.0" (https://www.iso.org/open-data.html).
 
-Because only identifiers and short titles are cited, no ISO/IEC text is reproduced or reLicensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+Because only identifiers and short titles are cited, no ISO/IEC text is reproduced or reLicensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
@@ -140,4 +140,4 @@ This mapping is versioned independently of ISO/IEC 27001. Material upstream chan
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
